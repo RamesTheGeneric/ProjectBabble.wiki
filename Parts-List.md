@@ -1,7 +1,7 @@
 # Notes:
-Although any camera can be used with Babble, the tracking quality can vary greatly depending on a variety of factors such as lighting, camera angle, camera framing, and field of view. If you decide to build something with your own components, please keep the following example of a “good image” in mind. 
+Although any camera can be used with Babble, the tracking quality can vary greatly depending on a variety of factors such as lighting, camera angle, camera framing, and field of view. If you decide to build something with your own components, please keep these notes of a “good image” in mind. 
 
-Below is an example of a good image. 
+A good image should have the following
 - Plenty of even lighting on the face that doesn’t change from the environment (Visible or Infrared)
 - Balanced field of view with an acceptable amount of distortion (120/130 deg)
 - Camera is horizontal with the mouth
