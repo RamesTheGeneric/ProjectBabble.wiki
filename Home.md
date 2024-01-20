@@ -13,7 +13,7 @@ These docs contain everything you need to or want to know about the project! In 
 *  Babble ambitions 
 *  About us
 ## Hardware links and build guide
-* Bill Of Materials
+* [Parts List](https://github.com/RamesTheGeneric/ProjectBabble/wiki/Parts-List)
 * Current 3D printed mounts
 * Assembling Babble
 ## Connecting Babble hardware to software
