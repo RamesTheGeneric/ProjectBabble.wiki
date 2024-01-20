@@ -12,13 +12,12 @@ A good image should have the following
 
 
 We recommend esp32 based openiris trackers with 120-160 degree lenses. 
-# Recommended parts list
 (Taken straight from the ETVR docs :3)
 
-## ESP setup options:
+# ESP setup options:
 There are two primary categories of trackers supported: wireless and wired. It's super important that you really look at all your options and consider your use case before making a decision.<br>
 
-### Option 1: Wireless over WiFi 2.4 GHz
+## Option 1: Wireless over WiFi 2.4 GHz
 This offers a good starting point as the ESP boards are cheaper than wired capable trackers. However, they can be a bit more temperamental and if you are using a wired headset, they start to make less sense.
 **Pros:**
 * Wider user adoption and greater support
@@ -30,7 +29,7 @@ This offers a good starting point as the ESP boards are cheaper than wired capab
 * Risk of radio interference with FBT and other WiFi 2.4 GHz devices
 * ESP32-CAM uses more power and heats up due to radio module power needs
 
-### Option 2: Wired over USB Serial (in beta)
+## Option 2: Wired over USB Serial (in beta)
 This is our latest setup recommended for users with wired headsets such as the Valve Index.<br>
 **Pros:**
 * Much better performance and higher framerates up to 70 FPS with lower latency
@@ -41,9 +40,9 @@ This is our latest setup recommended for users with wired headsets such as the V
 **Cons:**
 * Requires USB port i.e. on Valve Index and USB hub mounted on your headset
 * Can be more costly
-### Required parts
+## Required parts
 With that in mind, here are the required parts for the setup.
-## **Tracker boards:**
+# **Tracker boards:**
 **Recommended**
 * 1x XIAO ESP32-S3 Sense Modules
  Very small size, wireless and wired support, does not require an additional programmer or separate antennas:[ SeedStudio](https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html)<br>
@@ -62,7 +61,7 @@ Small:[ AliExpress](https://a.aliexpress.com/_ms1TzXc)
 Large:[ AliExpress](https://www.aliexpress.com/item/2255800868378357.html)
 [Amazon](https://www.amazon.com/gp/product/B09K3ZPY5Z/)
 
-### Cameras
+# **Cameras**
 Camera modules:
 
 The cameras that come with the boards can work, they however have an IR filter inside which will need to be removed if you use infrared lighting.
@@ -86,7 +85,7 @@ Alternatively:
 Things worth noting:
 * Some mounts may use a camera with a longer connector than the standard short one. Keep that in mind when selecting a camera to order ([Physics Dude's Index mount](https://github.com/Physics-Dude/Phys-Index-EyetrackVR-HW/tree/main) for example). 
 
-### USB Hubs - for if you are building the wired version
+# **USB Hubs - for if you are building the wired version**
 * 1x USB 3.0+ hub The hub needs to support MTT if you wish to use other high bandwidth devices with the ESPs. STT hubs can work if they are only used with other ESPs (Babble + ETVR). Here is a hub that supports MTT and is not expensive[ Amazon](https://www.amazon.com/dp/B09NDQGSPR)
 
 Ensure that it is of good quality, lightweight, compact in size, and I suggest a minimum of three ports - one for the face tracker and two for ESP32-S3 boards. Ensure that you acquire appropriate USB-A to USB-C adapters wherever required. For example the Valve Index only has one USB-A port. Such adapter[ Amazon.](https://a.co/d/gSWydCY)
@@ -104,7 +103,8 @@ If you are soldering and using custom cables:
 [28 AWG Amazon](https://www.amazon.com/Fermerry-Silicone-Stranded-Copper-Electrical/dp/B089CTT5X1/)
 * 1x Higher gauge wire to power IR emitters (V3 or V4 some assembly required)
 [34 AWG AliExpress](https://www.aliexpress.com/item/3256804720067942.html)
-### Lighting
+
+# **Lighting**
 For Babble you can use Infrared or visible light. Infrared is less distracting as you can’t see the light but it is susceptible to flicker from base stations if it’s not bright enough. Visible is immune to base station flicker but can potentially be distracting if your headset doesn’t block light too well.  
 **Recommended:**
 **Sourcing ETVR V3 LED Parts:**
@@ -122,13 +122,13 @@ NOTE: The resistance is significantly less than what would be used for eyetracki
 [357 ohm Digikey here](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF1206FT357R/1759919)
 [348 ohm LCSC here](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_BOURNS-CR1206-FX-3480ELF_C205328.html)
 
-Visible Alternative: 
+**Visible Alternative:** 
 * 1x WS2812B RGB aRGB LED (Visible Light)
 [AliExpress](https://www.aliexpress.us/item/2251801850504415.html)
 This ensures you get the correct IR emitter parts.
 * 1x Wire to power IR emitters
 [34 AWG AliExpress](https://www.aliexpress.com/item/3256804720067942.html)
-### 3D Printed Mounts
+# 3D Printed Mounts
 Mounts with a ★ next to them are the recommended mounts for the respected hmd. This is based on user feedback on what works best for most people.
 
 **Quest 2**
